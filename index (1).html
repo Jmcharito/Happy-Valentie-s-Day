@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine Bouquet</title>
+<style>
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(#fde7f3,#e0f7ff);
+    font-family:'Segoe UI',sans-serif;
+}
+
+.bouquet{
+    position:relative;
+    width:420px;
+    height:720px;
+}
+
+/* FLOWERS */
+.flower{
+    position:absolute;
+    width:70px;
+    height:70px;
+}
+
+.stem{
+    position:absolute;
+    width:6px;
+    height:160px;
+    background:#2e8b57;
+    top:60px;
+    left:32px;
+    border-radius:3px;
+}
+
+/* ROSE */
+.rose .petal{position:absolute;width:35px;height:35px;background:#ff5c8a;border-radius:50%;}
+.rose .p1{top:0;left:18px;}
+.rose .p2{top:18px;left:0;}
+.rose .p3{top:18px;right:0;}
+.rose .p4{bottom:0;left:18px;}
+.rose .center{position:absolute;top:22px;left:22px;width:26px;height:26px;background:#ffb3c6;border-radius:50%;}
+
+/* DAISY */
+.daisy .petal{position:absolute;width:30px;height:45px;background:white;border-radius:50%;}
+.daisy .p1{top:0;left:20px;}
+.daisy .p2{top:12px;left:0;transform:rotate(-45deg);}
+.daisy .p3{top:12px;right:0;transform:rotate(45deg);}
+.daisy .p4{bottom:0;left:20px;}
+.daisy .center{position:absolute;top:24px;left:24px;width:22px;height:22px;background:gold;border-radius:50%;}
+
+/* TULIP */
+.tulip .petal{position:absolute;width:30px;height:50px;background:#b85cff;border-radius:0 0 50% 50%;}
+.tulip .p1{left:0;}
+.tulip .p2{left:20px;}
+.tulip .p3{left:40px;}
+
+/* MESSAGE CARD */
+.letter{
+    position:absolute;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    width:85%;
+    max-height:420px;
+    overflow-y:auto;
+    background:white;
+    padding:18px 18px;
+    border-radius:16px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.18);
+    font-size:14px;
+    line-height:1.6;
+}
+
+/* POSITIONS */
+.f1{left:175px;top:40px;}
+.f2{left:90px;top:130px;}
+.f3{left:260px;top:130px;}
+
+</style>
+</head>
+
+<body>
+
+<div class="bouquet">
+
+    <!-- ROSE -->
+    <div class="flower rose f1">
+        <div class="petal p1"></div><div class="petal p2"></div>
+        <div class="petal p3"></div><div class="petal p4"></div>
+        <div class="center"></div><div class="stem"></div>
+    </div>
+
+    <!-- DAISY -->
+    <div class="flower daisy f2">
+        <div class="petal p1"></div><div class="petal p2"></div>
+        <div class="petal p3"></div><div class="petal p4"></div>
+        <div class="center"></div><div class="stem"></div>
+    </div>
+
+    <!-- TULIP -->
+    <div class="flower tulip f3">
+        <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+        <div class="stem"></div>
+    </div>
+
+    <!-- MESSAGE -->
+    <div class="letter">
+        <b>Happy Valentine’s Day, my beautiful wife.</b><br><br>
+
+        Thank you for choosing to love me and for staying with me through everything.  
+        Hindi kayang pantayan ng kahit sino ang love na binibigay mo sa’kin, kahit sa mga araw na masungit ka hehe, I still feel how deep and real your love is.<br><br>
+
+        Thank you for being patient with me. Thank you for not giving up on me kahit may moments na nagkukulang ako.  
+        You are God’s blessing in my life, my partner, my peace, my answered prayer.  
+        You’re not just someone I love, you’re someone I choose every day.<br><br>
+
+        Hindi man perfect lahat ngayon, but I promise you I’m building a future where you’re always secure, valued, and loved.  
+        I may not have everything yet, but I will always give you my best, my effort, my loyalty, my growth, and my heart.<br><br>
+
+        <b>Mahal na mahal kita. Walang kapantay. Walang kapalit.</b><br>
+        I will never let you go.<br>
+        Stay strong sa’tin, my love—this is long-term, lifetime, forever.<br><br>
+
+        <b>I love you. Always.</b><br>
+        <b>Maria Erica Joy - Charito 💍❤️</b><br><br>
+        Muah!!! 💋
+    </div>
+
+</div>
+
+</body>
+</html>
